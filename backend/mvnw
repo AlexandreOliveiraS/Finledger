@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Minimal wrapper; assumes mvn is installed, else fallback fails.
+mvn "$@"

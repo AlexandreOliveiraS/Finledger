@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/finledger       # se mapeou para 5433, troque aqui
+    username: finledger
+    password: finledger
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+        format_sql: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          secret-key: ${FINLEDGER_JWT_SECRET:0123456789abcdef0123456789abcdef}
+
+finledger:
+  jwt:
+    secret: ${FINLEDGER_JWT_SECRET:0123456789abcdef0123456789abcdef}

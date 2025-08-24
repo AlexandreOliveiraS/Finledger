@@ -1,0 +1,13 @@
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\FinledgerApplication.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\service\TransferService.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\web\AuthController.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\web\ApiController.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\domain\Account.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\repo\AccountRepository.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\config\OpenApiConfig.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\config\SecurityConfig.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\service\Errors.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\domain\LedgerEntry.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\domain\Transfer.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\repo\LedgerEntryRepository.java
+C:\Users\AlexandreAndDalety\Downloads\finledger\backend\src\main\java\com\finledger\repo\TransferRepository.java

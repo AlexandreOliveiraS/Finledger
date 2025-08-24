@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    container_name: finledger-db
+    environment:
+      POSTGRES_USER: finledger
+      POSTGRES_PASSWORD: finledger
+      POSTGRES_DB: finledger
+    ports:
+      - "5432:5432"
+    volumes:
+      - finledger_db:/var/lib/postgresql/data
+volumes:
+  finledger_db:
